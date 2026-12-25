@@ -87,6 +87,9 @@ Each **project** is a folder. Open the one you already have, start an empty one,
 <summary><b>What's new in 1.0</b></summary>
 <br>
 
+- With a full disk, saving never leaves a page or a history version cut in half (1.0.1).
+- Pages with very long names can be saved, and pages with thousands of links open several times faster (1.0.1).
+- Unfinished temporary files no longer reach GitHub, and a damaged project settings file is never replaced (1.0.1).
 - If a page changes on disk while you type, Onyx keeps what you wrote and leaves the other version in the history.
 - A page that isn't UTF-8 text is never overwritten: Onyx tells you why it can't open it.
 - Pages that are symbolic links save to the original file.
@@ -104,11 +107,11 @@ Open the [latest release](https://github.com/Amariless/Onyx/releases/latest) and
 
 | Your device | File to download | How to install |
 |:---|:---|:---|
-| **Windows 10 or 11** | `Onyx_1.0.0_x64-setup.exe` | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu, Debian, Linux Mint** | `Onyx_1.0.0_amd64.deb` | `sudo apt install ./Onyx_1.0.0_amd64.deb` |
-| **Fedora, openSUSE** | `Onyx-1.0.0-1.x86_64.rpm` | `sudo dnf install ./Onyx-1.0.0-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Onyx-1.0.0-1.x86_64.rpm` |
-| **Any other Linux** | `Onyx_1.0.0_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
-| **Android 8.0 or newer** | `Onyx_1.0.0_android-arm64.apk` | Open it on your phone and allow the install. Choose *Install anyway* if Play Protect asks. |
+| **Windows 10 or 11** | `Onyx_1.0.1_x64-setup.exe` | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
+| **Ubuntu, Debian, Linux Mint** | `Onyx_1.0.1_amd64.deb` | `sudo apt install ./Onyx_1.0.1_amd64.deb` |
+| **Fedora, openSUSE** | `Onyx-1.0.1-1.x86_64.rpm` | `sudo dnf install ./Onyx-1.0.1-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Onyx-1.0.1-1.x86_64.rpm` |
+| **Any other Linux** | `Onyx_1.0.1_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
+| **Android 8.0 or newer** | `Onyx_1.0.1_android-arm64.apk` | Open it on your phone and allow the install. Choose *Install anyway* if Play Protect asks. |
 
 </div>
 
