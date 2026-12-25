@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/Onyx/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/Onyx?label=version&color=6d5ce8" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/Onyx/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/Onyx.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-MIT-3d444d" alt="MIT license">
   <img src="https://img.shields.io/badge/platform-Windows_|_Linux_|_Android-3d444d" alt="Windows, Linux and Android">
 </p>
