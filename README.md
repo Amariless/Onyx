@@ -107,11 +107,11 @@ Open the [latest release](https://github.com/Amariless/Onyx/releases/latest) and
 
 | Your device | File to download | How to install |
 |:---|:---|:---|
-| **Windows 10 or 11** | `Onyx_1.0.1_x64-setup.exe` | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu, Debian, Linux Mint** | `Onyx_1.0.1_amd64.deb` | `sudo apt install ./Onyx_1.0.1_amd64.deb` |
-| **Fedora, openSUSE** | `Onyx-1.0.1-1.x86_64.rpm` | `sudo dnf install ./Onyx-1.0.1-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Onyx-1.0.1-1.x86_64.rpm` |
-| **Any other Linux** | `Onyx_1.0.1_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
-| **Android 8.0 or newer** | `Onyx_1.0.1_android-arm64.apk` | Open it on your phone and allow the install. Choose *Install anyway* if Play Protect asks. |
+| **Windows 10 or 11** | `Onyx_1.0.2_x64-setup.exe` | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
+| **Ubuntu, Debian, Linux Mint** | `Onyx_1.0.2_amd64.deb` | `sudo apt install ./Onyx_1.0.2_amd64.deb` |
+| **Fedora, openSUSE** | `Onyx-1.0.2-1.x86_64.rpm` | `sudo dnf install ./Onyx-1.0.2-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Onyx-1.0.2-1.x86_64.rpm` |
+| **Any other Linux** | `Onyx_1.0.2_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
+| **Android 8.0 or newer** | `Onyx_1.0.2_android-arm64.apk` | Open it on your phone and allow the install. Choose *Install anyway* if Play Protect asks. |
 
 </div>
 
