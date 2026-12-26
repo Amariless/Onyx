@@ -87,6 +87,9 @@ Each **project** is a folder. Open the one you already have, start an empty one,
 <summary><b>What's new in 1.0</b></summary>
 <br>
 
+- Typing in very large pages no longer stutters, and they open faster (1.0.2).
+- The graph of a project with thousands of pages appears at once (1.0.2).
+- Files marked read-only are never overwritten: Onyx warns you and keeps what you wrote (1.0.2).
 - With a full disk, saving never leaves a page or a history version cut in half (1.0.1).
 - Pages with very long names can be saved, and pages with thousands of links open several times faster (1.0.1).
 - Unfinished temporary files no longer reach GitHub, and a damaged project settings file is never replaced (1.0.1).
